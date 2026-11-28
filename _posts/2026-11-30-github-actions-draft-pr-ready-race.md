@@ -1,7 +1,7 @@
 ---
 title: "초안 PR에선 CI 안 돌게 해 놨더니, Ready 누르자마자 CI가 둘 다 취소된 이야기"
 description: "GitHub Actions를 초안(Draft) PR에서는 건너뛰고 Ready for review 때 한 번만 돌게 만들었다. 그런데 push 직후 바로 ready를 누르면 실행 두 개가 겹쳐 둘 다 취소됐다. 원인과 지금 쓰는 순서를 정리했다."
-date: 2026-11-30 21:00:00 +0900
+date: 2026-11-30 13:17:43 +0900
 categories: [개발, 급여 계산기]
 tags: [github-actions, ci, pull-request, concurrency]
 image:

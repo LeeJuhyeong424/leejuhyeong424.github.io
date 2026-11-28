@@ -1,7 +1,7 @@
 ---
 title: "안드로이드 에뮬레이터가 켜지고 1분 만에 멈췄는데 범인은 AdGuard였다"
 description: "Windows에서 안드로이드 에뮬레이터가 부팅 50~80초 뒤 계속 멈췄다. 코어 수, 화면 방식, 데이터 초기화, 업데이트까지 다 해 봤는데 원인은 전날 설치한 AdGuard 네트워크 드라이버였다."
-date: 2026-12-01 21:00:00 +0900
+date: 2026-11-30 22:18:26 +0900
 categories: [개발, 급여 계산기]
 tags: [android, emulator, windows, adguard, 트러블슈팅]
 image:
