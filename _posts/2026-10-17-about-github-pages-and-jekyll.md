@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages와 Jekyll
 description: Jekyll은 GitHub Pages를 기본으로 지원하는 정적 사이트 생성기입니다.
 date: 2026-10-17 00:00:00 +0900

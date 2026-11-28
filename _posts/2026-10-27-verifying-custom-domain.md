@@ -1,4 +1,5 @@
 ---
+published: false
 title: 사용자 지정 도메인 확인하기
 description: >-
   사용자 지정 도메인을 인증하면 다른 GitHub 사용자가 내 도메인을 탈취해

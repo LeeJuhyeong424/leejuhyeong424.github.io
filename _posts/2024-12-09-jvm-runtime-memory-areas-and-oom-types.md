@@ -1,4 +1,5 @@
 ---
+published: false
 title: "JVM 런타임 메모리 구조와 OOM 유형별 원인 및 컨테이너 힙 산정"
 description: "JVM Heap·Metaspace·Thread Stack·Direct Buffer·CodeCache 메모리 영역 구조와 OutOfMemoryError 유형별 진단 방법, Docker 컨테이너 환경의 MaxRAMPercentage 산정 기준을 정리합니다."
 date: 2024-12-09 12:00:00 +0900

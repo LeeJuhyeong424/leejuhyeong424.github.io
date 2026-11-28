@@ -1,4 +1,5 @@
 ---
+published: false
 title: Jekyll로 사이트에 콘텐츠 추가하기
 description: GitHub Pages의 Jekyll 사이트에 새 페이지나 글을 추가할 수 있습니다.
 date: 2026-10-20 00:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "JPA 대량 Insert에서 IDENTITY 전략과 JDBC 배치 처리 비교"
 description: "10만 건 Insert를 JPA IDENTITY, SEQUENCE pooled 옵티마이저, JdbcTemplate batchUpdate, 드라이버 배치 재작성 옵션 조합으로 측정하고 실제 배치 여부를 통계로 검증합니다."
 date: 2025-10-13 10:00:00 +0900

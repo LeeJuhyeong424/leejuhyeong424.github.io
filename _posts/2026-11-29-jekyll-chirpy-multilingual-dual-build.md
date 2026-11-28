@@ -1,4 +1,5 @@
 ---
+published: false
 render_with_liquid: false
 title: "Jekyll Chirpy 블로그에 이중 빌드 방식의 한영 다국어 구조 구축하기"
 description: "jekyll-polyglot 플러그인 없이 Jekyll의 collections_dir와 이중 빌드, rsync 병합, 상호 hreflang, 자동 검증으로 Chirpy 다국어 블로그를 구현한 과정을 정리합니다."

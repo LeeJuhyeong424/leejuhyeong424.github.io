@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages 제한 사항
 description: GitHub Pages의 사용 한도와 제한 사항을 알아봅니다.
 date: 2026-10-10 14:30:00 +0900

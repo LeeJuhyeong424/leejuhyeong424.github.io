@@ -1,4 +1,5 @@
 ---
+published: false
 title: Jekyll로 로컬에서 사이트 테스트하기
 description: GitHub Pages 사이트를 로컬에서 빌드해 사이트의 변경 사항을 미리 보고 테스트할 수 있습니다.
 date: 2026-10-19 00:00:00 +0900

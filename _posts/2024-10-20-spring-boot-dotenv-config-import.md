@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Spring Boot에서 별도 라이브러리 없이 .env 파일 로드하는 방법"
 description: "Spring Boot 내장 spring.config.import로 별도 라이브러리 없이 .env 파일을 로드하는 방법과 프로퍼티 우선순위, 프로덕션 Fail-Fast 구성, 실무 주의사항을 정리합니다."
 date: 2024-10-20 12:00:00 +0900

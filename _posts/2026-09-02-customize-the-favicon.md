@@ -1,4 +1,5 @@
 ---
+published: false
 title: 파비콘 커스터마이징하기
 date: 2026-09-02 01:20:00 +0900
 categories: [블로그, 튜토리얼]

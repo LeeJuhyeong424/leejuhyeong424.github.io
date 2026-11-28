@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages에서 하위 모듈 사용하기
 description: GitHub Pages에서 Git 하위 모듈(submodule)을 사용해 다른 프로젝트를 사이트 코드에 포함할 수 있습니다.
 date: 2026-10-15 00:00:00 +0900

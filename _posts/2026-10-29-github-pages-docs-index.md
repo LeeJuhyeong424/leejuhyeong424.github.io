@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages 문서 모음
 description: GitHub Pages 공식 문서 24편을 한국어로 옮긴 글들을 주제별로 정리한 목차입니다.
 date: 2026-10-29 00:00:00 +0900

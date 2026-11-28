@@ -1,4 +1,5 @@
 ---
+published: false
 title: 스프링 AI MCP Server 사용해보기
 description: Spring AI의 Model Context Protocol(MCP) 서버를 STDIO 형식으로 구성해 간단한 예제 서버를 만들어보는 방법을 정리합니다.
 date: 2025-11-03 12:00:00 +0900

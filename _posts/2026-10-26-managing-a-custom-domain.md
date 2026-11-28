@@ -1,4 +1,5 @@
 ---
+published: false
 title: 사용자 지정 도메인 관리하기
 description: GitHub Pages 사이트의 사용자 지정 도메인을 설정하거나 수정할 수 있습니다.
 date: 2026-10-26 00:00:00 +0900

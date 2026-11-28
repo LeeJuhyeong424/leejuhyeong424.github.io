@@ -1,4 +1,5 @@
 ---
+published: false
 title: Jekyll로 사이트에 테마 추가하기
 description: 테마를 추가하고 꾸며서 Jekyll 사이트를 내 스타일로 바꿀 수 있습니다.
 date: 2026-10-22 00:00:00 +0900

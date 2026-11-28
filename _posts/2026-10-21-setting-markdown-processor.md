@@ -1,4 +1,5 @@
 ---
+published: false
 title: Markdown 프로세서 설정하기
 description: GitHub Pages 사이트에서 Markdown을 렌더링할 때 사용할 Markdown 프로세서를 고를 수 있습니다.
 date: 2026-10-21 00:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages란?
 description: >-
   GitHub Pages를 사용하면 GitHub 저장소에서 바로 나, 조직, 프로젝트를 소개하는 웹사이트를 호스팅할 수 있습니다.

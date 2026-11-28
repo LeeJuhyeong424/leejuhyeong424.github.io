@@ -1,4 +1,5 @@
 ---
+published: false
 title: "HTTP 메서드 멱등성과 CORS 프리플라이트 및 브라우저 보안 정책"
 description: "HTTP 메서드의 안전성과 멱등성 구분을 통한 안전한 재시도 설계, 브라우저 동일 출처 정책(SOP)과 CORS 프리플라이트(OPTIONS) 동작 및 인증 쿠키 주의사항을 정리합니다."
 date: 2024-07-29 12:00:00 +0900

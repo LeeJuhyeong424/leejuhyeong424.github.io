@@ -1,4 +1,5 @@
 ---
+published: false
 title: HTTPS로 사이트 보호하기
 description: >-
   HTTPS는 다른 사람이 사이트로 오가는 트래픽을 엿보거나 조작하지 못하게 막는 암호화 계층을 추가합니다.

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Redisson·SETNX·DB 락 비교와 트랜잭션 경계에 맞춘 분산 락 적용"
 description: "동아리 굿즈 선착순 재고 차감에서 Redisson RLock, Lettuce SETNX 스핀 락, PostgreSQL advisory lock을 비교하고, @Transactional 안에서 락을 풀 때 생기는 초과 판매를 재현해 측정한 결과를 정리합니다."
 date: 2025-09-15 10:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages 빠른 시작
 description: >-
   GitHub Pages로 오픈 소스 프로젝트를 소개하거나, 블로그를 호스팅하거나, 이력서를 공유할 수 있습니다.

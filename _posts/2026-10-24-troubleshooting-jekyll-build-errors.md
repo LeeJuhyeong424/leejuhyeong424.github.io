@@ -1,4 +1,5 @@
 ---
+published: false
 title: Jekyll 빌드 오류 문제 해결
 description: Jekyll 빌드 오류 메시지를 보고 GitHub Pages 사이트의 문제를 해결하는 방법을 알아봅니다.
 date: 2026-10-24 00:00:00 +0900

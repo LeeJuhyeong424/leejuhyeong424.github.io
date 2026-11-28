@@ -1,4 +1,5 @@
 ---
+published: false
 title: "gradle-git-properties로 Swagger UI에 마지막 커밋 정보 표시하기"
 description: "Spring Boot에서 gradle-git-properties 플러그인과 GitProperties 빈을 활용해 Swagger UI에 마지막 커밋 해시, 브랜치, 커밋 링크, 배포 시각을 표시하는 방법과 테스트·CI·운영 주의사항을 정리합니다."
 date: 2024-10-05 12:00:00 +0900

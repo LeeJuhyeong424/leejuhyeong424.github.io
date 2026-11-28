@@ -1,4 +1,5 @@
 ---
+published: false
 title: "EditorConfig와 ktlint로 Kotlin 프로젝트 코드 스타일 자동화하기"
 description: "Kotlin 프로젝트에서 EditorConfig와 ktlint Gradle 플러그인, GitHub Actions CI를 연동해 코드 스타일 검사와 포맷팅을 자동화하는 실무 설정을 정리합니다."
 date: 2024-11-04 12:00:00 +0900

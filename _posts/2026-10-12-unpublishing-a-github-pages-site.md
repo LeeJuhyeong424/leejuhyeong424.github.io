@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages 사이트 게시 취소하기
 description: >-
   GitHub Pages 사이트의 게시를 취소하면 현재 배포가 제거되어 사이트를 더 이상 볼 수 없게 됩니다.

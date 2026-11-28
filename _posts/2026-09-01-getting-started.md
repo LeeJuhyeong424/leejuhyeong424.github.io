@@ -1,4 +1,5 @@
 ---
+published: false
 title: 시작하기
 description: >-
   Chirpy의 기본 사항을 한눈에 살펴봅니다.

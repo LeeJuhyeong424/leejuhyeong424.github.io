@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages 사이트 만들기
 description: 새 저장소나 기존 저장소에서 GitHub Pages 사이트를 만들 수 있습니다.
 date: 2026-10-10 14:20:00 +0900

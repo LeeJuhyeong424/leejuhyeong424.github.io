@@ -1,4 +1,5 @@
 ---
+published: false
 title: 404 오류 문제 해결
 description: GitHub Pages 사이트에서 404 오류가 나타나는 흔한 원인과 해결 방법을 알아봅니다.
 date: 2026-10-16 00:00:00 +0900

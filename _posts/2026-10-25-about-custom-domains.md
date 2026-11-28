@@ -1,4 +1,5 @@
 ---
+published: false
 title: 사용자 지정 도메인 알아보기
 description: >-
   GitHub Pages는 사용자 지정 도메인을 지원합니다. octocat.github.io 같은 기본 주소 대신

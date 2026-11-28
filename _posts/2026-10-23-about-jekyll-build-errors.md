@@ -1,4 +1,5 @@
 ---
+published: false
 title: Jekyll 빌드 오류 알아보기
 description: >-
   Jekyll이 로컬이나 GitHub에서 GitHub Pages 사이트를 빌드하다가 오류를 만나면,

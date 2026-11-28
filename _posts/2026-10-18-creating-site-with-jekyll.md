@@ -1,4 +1,5 @@
 ---
+published: false
 title: Jekyll로 GitHub Pages 사이트 만들기
 description: Jekyll을 사용해 새 저장소나 기존 저장소에 GitHub Pages 사이트를 만들 수 있습니다.
 date: 2026-10-18 00:00:00 +0900

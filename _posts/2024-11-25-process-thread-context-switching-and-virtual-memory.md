@@ -1,4 +1,5 @@
 ---
+published: false
 title: "JVM 프로세스와 OS 스레드의 메모리 격리 및 컨텍스트 스위칭 비용"
 description: "리눅스 위에서 동작하는 JVM 프로세스와 OS 스레드의 메모리 구조, PCB·TCB 컨텍스트 스위칭과 CPU 캐시 오염 비용, 가상 메모리와 OOM Killer 동작 원리를 정리합니다."
 date: 2024-11-25 12:00:00 +0900

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Blocking과 Non-Blocking I/O 모델 및 리눅스 epoll과 Tomcat·Netty 구조"
 description: "Sync·Async와 Blocking·Non-Blocking 4가지 I/O 모델, 리눅스 select·poll 대비 epoll의 이벤트 기반 다중화 원리, 그리고 Tomcat 스레드 풀과 Netty 이벤트 루프의 차이를 정리합니다."
 date: 2024-12-02 12:00:00 +0900

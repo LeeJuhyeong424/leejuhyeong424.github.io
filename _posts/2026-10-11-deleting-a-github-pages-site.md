@@ -1,4 +1,5 @@
 ---
+published: false
 title: GitHub Pages 사이트 삭제하기
 description: GitHub Pages 사이트를 삭제하는 방법을 알아봅니다.
 date: 2026-10-11 00:00:00 +0900

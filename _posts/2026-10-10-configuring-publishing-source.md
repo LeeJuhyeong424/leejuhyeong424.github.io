@@ -1,4 +1,5 @@
 ---
+published: false
 title: 게시 원본 구성하기
 description: >-
   특정 브랜치에 변경 사항이 push될 때 GitHub Pages 사이트가 게시되도록 구성하거나,

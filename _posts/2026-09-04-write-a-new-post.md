@@ -1,4 +1,5 @@
 ---
+published: false
 title: 새 글 작성하기
 date: 2026-09-04 11:00:00 +0900
 categories: [블로그, 튜토리얼]

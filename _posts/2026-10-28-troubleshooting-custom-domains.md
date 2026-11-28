@@ -1,4 +1,5 @@
 ---
+published: false
 title: 사용자 지정 도메인 문제 해결
 description: GitHub Pages 사이트의 사용자 지정 도메인에서 흔히 생기는 오류를 확인하고 해결합니다.
 date: 2026-10-28 00:00:00 +0900
