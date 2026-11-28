@@ -81,4 +81,4 @@ image:
 
 이걸로 0~9단계가 다 끝났다. 근데 출시 전에 손볼 게 계속 나왔다. 그중 하나가 에뮬레이터가 계속 멈추던 일이다.
 
-**다음 글:** [에뮬레이터 멈춤 범인은 AdGuard](/posts/android-emulator-freeze-adguard/)
+**다음 글:** 에뮬레이터 멈춤 범인은 AdGuard
