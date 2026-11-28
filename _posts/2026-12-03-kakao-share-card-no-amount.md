@@ -1,8 +1,8 @@
 ---
-title: "카카오톡 공유 카드에 급여 금액을 일부러 안 넣은 이유"
+title: "[급여 계산기 개발기 #10] 카카오톡 공유 카드에 급여 금액을 일부러 안 넣은 이유"
 description: "급여 명세서를 카카오톡으로 공유하는 기능을 피드 템플릿으로 꾸몄다. 보낸 말풍선은 지울 수 없어서 금액은 빼고, 링크를 열어야 보이게 했다. Next.js 정적 내보내기에서 OG 태그 넣은 방법도 정리했다."
-date: 2026-11-29 22:40:43 +0900
-categories: [개발, 급여 계산기]
+date: 2026-12-03 19:38:34 +0900
+categories: [급여 계산기 개발기]
 tags: [kakao, 카카오톡공유, og-tag, nextjs, 개인정보]
 image:
   path: /assets/img/posts/salary-calc/share-banner.png
