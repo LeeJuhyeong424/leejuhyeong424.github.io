@@ -196,5 +196,5 @@ Java 17/21 업그레이드 중 `InaccessibleObjectException`을 임시로 우회
 
 ### 참고 자료
 
-{% linkpreview "https://openjdk.org/projects/jigsaw/spec/" %}
-{% linkpreview "https://docs.oracle.com/en/java/javase/21/docs/specs/man/jlink.html" %}
+<https://openjdk.org/projects/jigsaw/spec/>
+<https://docs.oracle.com/en/java/javase/21/docs/specs/man/jlink.html>

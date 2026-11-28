@@ -179,5 +179,5 @@ WildFly(JBeret)나 Open Liberty 같은 Jakarta EE 표준 서버에서 CDI 기반
 
 ### 참고 자료
 
-{% linkpreview "https://jakarta.ee/specifications/batch/2.1/" %}
-{% linkpreview "https://docs.spring.io/spring-batch/reference/index.html" %}
+<https://jakarta.ee/specifications/batch/2.1/>
+<https://docs.spring.io/spring-batch/reference/index.html>

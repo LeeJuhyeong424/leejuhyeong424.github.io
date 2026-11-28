@@ -208,6 +208,6 @@ springdoc:
 
 `gradle-git-properties`와 `GitProperties` 빈을 `SwaggerConfig`에 연결하면 별도 소통 없이도 Swagger UI에서 현재 서버의 배포 커밋을 즉시 확인할 수 있습니다. `src/test/resources/git.properties`, CI의 `fetch-depth: 0`, 운영 프로필의 `SWAGGER_ENABLED:false` 제어를 함께 적용하면 안전하게 운영할 수 있습니다.
 
-{% linkpreview "https://github.com/n0mer/gradle-git-properties" %}
+<https://github.com/n0mer/gradle-git-properties>
 
-{% linkpreview "https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.info.git-commit-information" %}
+<https://docs.spring.io/spring-boot/reference/actuator/endpoints.html#actuator.endpoints.info.git-commit-information>

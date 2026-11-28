@@ -294,6 +294,6 @@ LLM을 실무 백엔드에 연동할 때 비결정론적인 응답을 휴리스�
 ---
 
 ### 참고 자료
-- {% linkpreview "https://ai.google.dev/gemini-api/docs/structured-output" %}
-- {% linkpreview "https://docs.spring.io/spring-ai/reference/api/chatclient.html" %}
+- <https://ai.google.dev/gemini-api/docs/structured-output>
+- <https://docs.spring.io/spring-ai/reference/api/chatclient.html>
 

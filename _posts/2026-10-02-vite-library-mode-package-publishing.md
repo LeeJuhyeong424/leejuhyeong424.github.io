@@ -287,4 +287,4 @@ pnpm link --global @namju/design-system
 
 공통 컴포넌트나 비즈니스 로직을 사내 패키지로 모듈화할 계획이 있다면, Vite 라이브러리 모드와 `vite-plugin-dts`를 기반으로 표준 패키지 번들링 환경을 구축해 보시기를 추천합니다.
 
-{% linkpreview "https://vite.dev/guide/build.html#library-mode" %}
+<https://vite.dev/guide/build.html#library-mode>

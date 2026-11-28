@@ -241,6 +241,6 @@ java.lang.IllegalStateException: The remote endpoint was in state [TEXT_FULL_WRI
 
 JSR-356은 서블릿 컨테이너 위에서 전이중 통신을 수행하는 표준 기반을, Spring STOMP는 라우팅·구독·외부 브로커 연동이라는 메시징 계층을 제공합니다. 바이너리·초저지연 요구사항에는 저수준 WebSocket을, 채팅·알림 등 다중 토픽 서비스에는 Spring STOMP와 외부 브로커 조합을 권장합니다.
 
-{% linkpreview "https://jakarta.ee/specifications/websocket/2.1/" %}
+<https://jakarta.ee/specifications/websocket/2.1/>
 
-{% linkpreview "https://docs.spring.io/spring-framework/reference/web/websocket/stomp.html" %}
+<https://docs.spring.io/spring-framework/reference/web/websocket/stomp.html>

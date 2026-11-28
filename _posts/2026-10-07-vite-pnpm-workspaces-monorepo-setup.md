@@ -285,4 +285,4 @@ pnpm Workspaces의 고유한 디스크 절약 및 격리 메커니즘과 Vite의
 
 `resolve.dedupe`를 통한 모듈 싱글톤 보장과 `optimizeDeps.exclude`를 통한 소스 레벨 HMR 전략을 기억한다면, 다중 프로젝트 간 코드 공유의 효율성을 극대화할 수 있을 것입니다.
 
-{% linkpreview "https://pnpm.io/workspaces" %}
+<https://pnpm.io/workspaces>

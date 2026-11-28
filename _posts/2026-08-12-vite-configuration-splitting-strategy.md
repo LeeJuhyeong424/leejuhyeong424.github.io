@@ -214,4 +214,4 @@ _pnpm build:prod 실행 시 vendor-react, vendor-ui 청크가 독립 분리된 �
 
 지금까지 Vite 시리즈 Module 1을 통해 **Native ESM 코어 아키텍처, esbuild 사전 번들링 및 캐시 메커니즘, 환경 변수 주입, TypeScript 경로 별칭, 그리고 설정 모듈화 전략**까지 Vite의 핵심 기반을 모두 살펴보았습니다.
 
-{% linkpreview "https://vite.dev/config/" %}
+<https://vite.dev/config/>

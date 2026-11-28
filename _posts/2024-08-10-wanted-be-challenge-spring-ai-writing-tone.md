@@ -286,4 +286,4 @@ class WritingToneCommandService(
 > 외부 LLM 호출을 트랜잭션 밖으로 격리하고 도메인 포트로 벤더 의존성을 차단해 두면, 모델 교체와 트래픽 증가 모두에 유연하게 대응할 수 있습니다.
 {: .prompt-tip }
 
-{% linkpreview "https://docs.spring.io/spring-ai/reference/api/chatclient.html" %}
+<https://docs.spring.io/spring-ai/reference/api/chatclient.html>

@@ -278,6 +278,6 @@ UUIDv7의 상위 48비트는 엔티티가 생성된 밀리초 시각을 그대�
 
 ## 참고 자료
 
-{% linkpreview "https://datatracker.ietf.org/doc/rfc9562/" %}
+<https://datatracker.ietf.org/doc/rfc9562/>
 
-{% linkpreview "https://docs.jboss.org/hibernate/orm/6.2/userguide/html_single/Hibernate_User_Guide.html#identifiers-generators-uuid" %}
+<https://docs.jboss.org/hibernate/orm/6.2/userguide/html_single/Hibernate_User_Guide.html#identifiers-generators-uuid>

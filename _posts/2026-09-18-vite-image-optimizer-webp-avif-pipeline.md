@@ -224,4 +224,4 @@ _AVIF와 WebP 파일이 정상적으로 빌드 디렉토리에 산출되었음�
 
 이 6가지 최적화 기법을 프로젝트 상황에 맞춰 단계별로 적용해 보신다면, 대규모 프로덕션 환경에서도 타협 없는 최고의 웹 성능을 달성하실 수 있을 것입니다.
 
-{% linkpreview "https://github.com/FatehAK/vite-plugin-image-optimizer" %}
+<https://github.com/FatehAK/vite-plugin-image-optimizer>

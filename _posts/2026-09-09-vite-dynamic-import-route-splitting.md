@@ -282,4 +282,4 @@ Vite에 의해 해시가 부여된 청크 파일들(`HomeView-D1a8.js`)은 `Cach
 
 다음 포스트에서는 이렇게 분할된 청크들 내부에 불필요하게 포함된 데드 코드가 없는지 시각적으로 감사(Audit)하는 `rollup-plugin-visualizer`와 트리 쉐이킹(Tree-shaking) 점검 기법을 다루겠습니다.
 
-{% linkpreview "https://vite.dev/guide/features.html#preload-directives-generation" %}
+<https://vite.dev/guide/features.html#preload-directives-generation>

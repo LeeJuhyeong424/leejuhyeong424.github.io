@@ -264,4 +264,4 @@ fun createArticle(
 
 외부 이미지 업로드 연동 시 `StorageService`로 프로파일별 구현을 분리하고, Spring 6 `@HttpExchange`·`RestClient`에 Connect/Read 타임아웃을 명시해 장애 전파를 막아야 합니다. 여기에 `TransactionTemplate`으로 외부 HTTP I/O와 DB 쓰기 트랜잭션을 분리하면 HikariCP 커넥션 풀을 안정적으로 보호할 수 있습니다.
 
-{% linkpreview "https://docs.spring.io/spring-framework/reference/integration/rest-clients.html#rest-http-interface" %}
+<https://docs.spring.io/spring-framework/reference/integration/rest-clients.html#rest-http-interface>

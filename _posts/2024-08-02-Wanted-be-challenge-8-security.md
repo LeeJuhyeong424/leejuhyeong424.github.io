@@ -328,4 +328,4 @@ fun updateArticle(
 > 2. **`setAuthorityPrefix("")` 누락**: 접두사를 비우지 않으면 `ROLE_ADMIN`이 `SCOPE_ROLE_ADMIN`으로 매핑되어 `hasRole('ROLE_ADMIN')`이 항상 403을 반환합니다. 200/401/403과 Refresh Token 혼용 차단 테스트를 함께 유지해야 합니다.
 {: .prompt-warning }
 
-{% linkpreview "https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge" %}
+<https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge>

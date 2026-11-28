@@ -176,6 +176,6 @@ MCP 서버 설정 파일 (JSON, 예: mcp-config.json)
 ## 참고 링크
 실습에 사용한 공식 문서와 예제 저장소:
 - 공식 문서: 
-  {% linkpreview "https://docs.spring.io/spring-ai/reference/api/mcp/mcp-overview.html" %}
+  <https://docs.spring.io/spring-ai/reference/api/mcp/mcp-overview.html>
 - GitHub 예제 코드: 
-  {% linkpreview "https://github.com/cmsong111/spring-ai-mcp-example" %}
+  <https://github.com/cmsong111/spring-ai-mcp-example>

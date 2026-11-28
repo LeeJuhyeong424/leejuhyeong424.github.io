@@ -133,4 +133,4 @@ JWT_SECRET=my-secret-key
 
 `spring.config.import: optional:file:.env[.properties]`에 `.env.template` 공유, `.gitignore` 차단, `application-prod.yml`의 Fail-Fast 구성을 결합하면 별도 라이브러리 없이도 로컬 편의성과 운영 보안을 함께 챙길 수 있습니다.
 
-{% linkpreview "https://docs.spring.io/spring-boot/reference/features/external-config.html" %}
+<https://docs.spring.io/spring-boot/reference/features/external-config.html>

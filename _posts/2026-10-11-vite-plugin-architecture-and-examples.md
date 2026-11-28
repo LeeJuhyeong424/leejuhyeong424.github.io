@@ -436,4 +436,4 @@ Vite 플러그인은 복잡한 번들러 내부를 직접 건드리지 않고도
 
 특히 **Vite 7의 과도기 지원을 거쳐 Vite 8에서 Rolldown 단일 통합 번들러로 진화**함에 따라, 개발 환경과 프로덕션 빌드 간의 불일치가 완전히 해소되고 번들링 속도가 비약적으로 향상되고 있습니다. 프로젝트 내에서 반복되는 빌드 전후 작업이나 개발 서버 연동 작업이 있다면, 미래 Vite 8 Rolldown 생태계까지 내다보는 유연한 커스텀 Vite 플러그인을 직접 구축해 보시기를 권장합니다.
 
-{% linkpreview "https://vite.dev/guide/api-plugin.html" %}
+<https://vite.dev/guide/api-plugin.html>

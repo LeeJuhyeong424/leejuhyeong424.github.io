@@ -149,6 +149,6 @@ server:
 
 요구사항을 도메인 경계와 운영 제약으로 정리한 뒤 3계층 CQRS 라이트, `BaseTimeEntity`와 명시적 이벤트 발행, Virtual Threads·Graceful Shutdown·OSIV 비활성화로 기본 골격을 세웠습니다. 전체 소스와 템플릿은 아래 저장소에서 확인할 수 있습니다.
 
-{% linkpreview "https://github.com/dev-mentoring/template" %}
+<https://github.com/dev-mentoring/template>
 
-{% linkpreview "https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge" %}
+<https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge>

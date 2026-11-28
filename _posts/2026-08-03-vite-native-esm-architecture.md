@@ -161,4 +161,4 @@ Vite가 기존 번들러의 한계를 극복할 수 있었던 핵심은 브라�
 
 하지만 현실의 프론트엔드 생태계에는 여전히 CommonJS 형식으로 배포된 수많은 npm 패키지들이 존재하며, 수백 개의 내부 파일로 쪼개진 라이브러리가 초래하는 HTTP 요청 폭포(Waterfall) 현상이라는 또 다른 과제가 남아 있습니다. 다음 포스트에서는 이러한 한계를 해결하기 위해 Vite가 도입한 **esbuild 의존성 사전 번들링(Pre-bundling)과 캐시 제어 메커니즘**, 그리고 향후 Rolldown 통합으로 이어지는 흐름을 살펴보겠습니다.
 
-{% linkpreview "https://vite.dev/guide/why.html" %}
+<https://vite.dev/guide/why.html>

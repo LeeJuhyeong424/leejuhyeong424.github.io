@@ -182,4 +182,4 @@ docker run --rm -i \
 
 ### 참고 자료
 
-{% linkpreview "https://www.jetbrains.com/help/idea/http-client-in-product-code-editor.html" %}
+<https://www.jetbrains.com/help/idea/http-client-in-product-code-editor.html>

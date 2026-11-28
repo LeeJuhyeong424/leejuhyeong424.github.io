@@ -216,4 +216,4 @@ Vite 7에서의 Rollup 최적화 패턴을 잘 이해해 두면, 향후 Vite 8�
 
 프로젝트의 라이브러리 사용 현황을 주기적으로 점검하고, 무거운 라이브러리는 청크 분리와 함께 다음 포스트에서 다룰 라우트 단위 동적 임포트(Dynamic Import)를 병행하여 점진적으로 최적화해 나가는 것을 추천합니다.
 
-{% linkpreview "https://rollupjs.org/configuration-options/#output-manualchunks" %}
+<https://rollupjs.org/configuration-options/#output-manualchunks>

@@ -374,4 +374,4 @@ Vite의 저수준 SSR 아키텍처는 현대 메타 프레임워크가 내부적
 
 프론트엔드 빌드 도구로서의 Vite를 넘어 서버 사이드 렌더링 파이프라인의 핵심 엔진으로서 Vite의 유연성을 적극 활용해 보시기를 권장합니다.
 
-{% linkpreview "https://vite.dev/guide/ssr.html" %}
+<https://vite.dev/guide/ssr.html>

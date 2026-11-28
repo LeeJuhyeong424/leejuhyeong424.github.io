@@ -150,8 +150,8 @@ jobs:
 
 ## 참고 자료
 
-{% linkpreview "https://editorconfig.org/" %}
+<https://editorconfig.org/>
 
-{% linkpreview "https://pinterest.github.io/ktlint/latest/" %}
+<https://pinterest.github.io/ktlint/latest/>
 
-{% linkpreview "https://github.com/JLLeitschuh/ktlint-gradle" %}
+<https://github.com/JLLeitschuh/ktlint-gradle>

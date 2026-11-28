@@ -288,4 +288,4 @@ jobs:
 
 Vitest는 단순히 "Jest의 빠른 대안"에 머무르지 않고, Vite가 제공하는 최신 번들러 아키텍처와 완벽하게 융합된 차세대 프론트엔드 테스트 환경입니다. 설정 중복으로 인한 고통과 느린 테스트 속도로 피로감을 느끼고 있었다면, Vitest를 도입하여 개발 서버와 100% 동일한 컨텍스트에서 쾌적한 TDD 환경을 경험해 보시기를 권장합니다.
 
-{% linkpreview "https://vitest.dev/guide/" %}
+<https://vitest.dev/guide/>

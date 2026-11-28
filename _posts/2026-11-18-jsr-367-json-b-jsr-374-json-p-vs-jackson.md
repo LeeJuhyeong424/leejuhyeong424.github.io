@@ -190,6 +190,6 @@ JSON-B는 `java.time`을 ISO-8601 문자열로 기본 직렬화하지만, 순수
 
 정리하면, JSR-374(JSON-P)와 JSR-367(JSON-B)은 자바 공식 JSON 계층 표준으로서 의미가 분명하지만, 실무에서는 사용 중인 런타임(Spring Boot vs Jakarta EE/Quarkus)과 언어(Kotlin 지원 여부)에 맞춰 Jackson과의 트레이드오프를 판단하는 것이 합리적입니다.
 
-{% linkpreview "https://jakarta.ee/specifications/jsonb/3.0/" %}
+<https://jakarta.ee/specifications/jsonb/3.0/>
 
-{% linkpreview "https://jakarta.ee/specifications/jsonp/2.1/" %}
+<https://jakarta.ee/specifications/jsonp/2.1/>

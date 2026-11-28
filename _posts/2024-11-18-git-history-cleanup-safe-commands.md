@@ -141,6 +141,6 @@ git revert -m 1 <머지_커밋_해시>
 
 저장소 설정에서 주요 브랜치의 Force Push를 차단해 두고, 로컬 피처 브랜치에서는 `reset --soft`·`rebase -i` → `--force-with-lease --force-if-includes` → 실수 시 `reflog` 복구 흐름을 익혀 두면 안전하게 깔끔한 히스토리를 유지할 수 있습니다.
 
-{% linkpreview "https://git-scm.com/docs/git-push" %}
+<https://git-scm.com/docs/git-push>
 
-{% linkpreview "https://git-scm.com/docs/git-reflog" %}
+<https://git-scm.com/docs/git-reflog>

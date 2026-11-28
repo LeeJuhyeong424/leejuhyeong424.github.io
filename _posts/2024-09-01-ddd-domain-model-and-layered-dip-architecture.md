@@ -210,4 +210,4 @@ Spring 내부 동작을 보면 컴파일 타임에는 `order.application`과 `or
 
 1~2장의 핵심은 하위 도메인 분리, 유비쿼터스 언어, 엔티티와 불변 밸류 구분, 그리고 필요한 경계에 대한 DIP 적용으로 복잡도를 통제하는 데 있습니다. 책의 원본 Java 예제는 아래 저장소에서 확인할 수 있습니다.
 
-{% linkpreview "https://github.com/madvirus/ddd-start2" %}
+<https://github.com/madvirus/ddd-start2>

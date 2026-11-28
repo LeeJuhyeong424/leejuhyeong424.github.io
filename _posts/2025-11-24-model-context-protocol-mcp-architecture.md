@@ -246,8 +246,8 @@ sequenceDiagram
 
 ## 참고 자료
 - Model Context Protocol 공식 명세서:  
-  {% linkpreview "https://modelcontextprotocol.io/introduction" %}
+  <https://modelcontextprotocol.io/introduction>
 - Anthropic MCP Specification GitHub:  
-  {% linkpreview "https://github.com/modelcontextprotocol/specification" %}
+  <https://github.com/modelcontextprotocol/specification>
 - JSON-RPC 2.0 Specification:  
-  {% linkpreview "https://www.jsonrpc.org/specification" %}
+  <https://www.jsonrpc.org/specification>

@@ -334,4 +334,4 @@ CSS로 자르는 대신 애드센스 공식 고정 규격(`display: inline-block
 
 공식 훅과 수동 배치 스크립트로 전환한 뒤 포스트 카드 깨짐과 모바일 대형 배너 문제가 모두 사라졌고, 테마 업데이트 부담도 줄었습니다. 반응형 광고 코드 수정 기준은 애드센스 공식 문서를 참고하시기 바랍니다.
 
-{% linkpreview "https://support.google.com/adsense/answer/9183363" %}
+<https://support.google.com/adsense/answer/9183363>

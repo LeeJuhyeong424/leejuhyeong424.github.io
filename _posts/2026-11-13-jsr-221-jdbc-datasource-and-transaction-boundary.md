@@ -263,6 +263,6 @@ class AccountTransferServiceTest {
 
 ## 참고 자료
 
-{% linkpreview "https://jcp.org/en/jsr/detail?id=221" %}
+<https://jcp.org/en/jsr/detail?id=221>
 
-{% linkpreview "https://github.com/brettwooldridge/HikariCP" %}
+<https://github.com/brettwooldridge/HikariCP>

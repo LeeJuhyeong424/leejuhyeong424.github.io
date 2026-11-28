@@ -24,7 +24,7 @@ image:
 [스프링 공식 레퍼런스 문서](https://docs.spring.io)
 
 <!-- 노션 스타일 링크 프리뷰: 시각적 맥락을 풍부하게 제공 -->
-{% raw %}{% linkpreview "https://docs.spring.io" %}{% endraw %}
+{% raw %}<https://docs.spring.io>{% endraw %}
 ```
 
 이를 정적 블로그(Jekyll) 환경에서 구현하기 위해 **`jekyll-linkpreview`** 플러그인을 도입했습니다.
@@ -71,7 +71,7 @@ plugins:
 
 ## 3. 핵심 문제 발생: 우측 목차(TOC) 오염 사태
 
-플러그인을 설정한 뒤 본문에 `{% raw %}{% linkpreview "https://github.com" %}{% endraw %}` 태그를 추가하여 로컬에서 확인해 보았습니다.
+플러그인을 설정한 뒤 본문에 `{% raw %}<https://github.com>{% endraw %}` 태그를 추가하여 로컬에서 확인해 보았습니다.
 
 카드는 화면에 잘 나타났지만, **우측 목차(TOC) 사이드바에서 치명적인 문제**가 발견되었습니다:
 
@@ -213,10 +213,10 @@ plugins:
 
 ```markdown
 <!-- 실제 사용 예시 -->
-{% raw %}{% linkpreview "https://github.com/cmsong111/blog" %}{% endraw %}
+{% raw %}<https://github.com/cmsong111/blog>{% endraw %}
 ```
 
-{% linkpreview "https://github.com/cmsong111/blog" %}
+<https://github.com/cmsong111/blog>
 
 ---
 

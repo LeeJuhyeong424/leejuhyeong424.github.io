@@ -225,6 +225,6 @@ public class MoneyEmbeddable {
 
 ## 참고 자료
 
-{% linkpreview "https://jcp.org/en/jsr/detail?id=354" %}
+<https://jcp.org/en/jsr/detail?id=354>
 
-{% linkpreview "https://github.com/JavaMoney/jsr354-ri" %}
+<https://github.com/JavaMoney/jsr354-ri>

@@ -171,4 +171,4 @@ Chirpy 7.x는 Dart Sass의 `@use` 규칙과 프로덕션 번들 분기를 파일
 
 `assets/css/jekyll-theme-chirpy.scss` 한 파일만으로 모바일 한글 타이포그래피, Rouge 오탐 붉은 배경, 코드 블록 한글 폰트를 모두 정돈했습니다. 수정 후에는 390px 모바일 에뮬레이션과 다크/라이트 모드 전환을 함께 확인하는 것이 좋습니다. Jekyll의 Sass 자산 처리는 공식 문서를 참고하시기 바랍니다.
 
-{% linkpreview "https://jekyllrb.com/docs/assets/" %}
+<https://jekyllrb.com/docs/assets/>

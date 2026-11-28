@@ -181,4 +181,4 @@ println(
 
 ## References
 
-{% linkpreview "https://naver.github.io/fixture-monkey/v1-1-0/" %}
+<https://naver.github.io/fixture-monkey/v1-1-0/>

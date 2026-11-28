@@ -497,5 +497,5 @@ JPA `@Version`과 폼 히든 필드를 결합하면 데이터베이스 커넥션
 
 ### 참고 자료
 
-- {% linkpreview "https://docs.spring.io/spring-data/jpa/reference/jpa/locking.html" %}
-- {% linkpreview "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html#locking-optimistic" %}
+- <https://docs.spring.io/spring-data/jpa/reference/jpa/locking.html>
+- <https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html#locking-optimistic>

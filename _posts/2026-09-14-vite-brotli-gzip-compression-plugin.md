@@ -178,4 +178,4 @@ Vite에서 단 몇 줄의 플러그인 설정으로 고효율 Brotli 파일을 �
 
 다음 포스트에서는 최신 자바스크립트 스펙을 유지하면서도 구형 브라우저(IE11, 구형 모바일 웹뷰)를 완벽히 호환할 수 있도록 이중 번들을 생성하는 `@vitejs/plugin-legacy` 활용법을 다루겠습니다.
 
-{% linkpreview "https://github.com/vbenjs/vite-plugin-compression" %}
+<https://github.com/vbenjs/vite-plugin-compression>

@@ -191,4 +191,4 @@ CI 파이프라인에서 주기적으로 번들 크기 임계치(Size Limit)를 
 
 다음 포스트에서는 빌드 완료된 정적 에셋의 네트워크 전송 페이로드를 극적으로 압축하는 `vite-plugin-compression`과 Gzip/Brotli 사전 압축(Pre-compression) 파이프라인을 구축해 보겠습니다.
 
-{% linkpreview "https://github.com/btd/rollup-plugin-visualizer" %}
+<https://github.com/btd/rollup-plugin-visualizer>

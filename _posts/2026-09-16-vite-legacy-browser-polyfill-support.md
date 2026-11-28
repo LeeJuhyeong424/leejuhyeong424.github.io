@@ -174,4 +174,4 @@ _type="module"과 nomodule 태그가 완벽히 분리 배치된 dist/index.html 
 
 다음 포스트에서는 빌드 타임에 이미지 에셋(PNG, JPEG, SVG)을 WebP 및 AVIF 차세대 포맷으로 자동 변환하고 무손실 압축하는 `vite-plugin-image-optimizer` 파이프라인을 구성해 보겠습니다.
 
-{% linkpreview "https://github.com/vitejs/vite/tree/main/packages/plugin-legacy" %}
+<https://github.com/vitejs/vite/tree/main/packages/plugin-legacy>

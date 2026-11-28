@@ -188,4 +188,4 @@ server:
 
 조회수 중복 방지는 Redis 원자 연산(`SET NX EX`), JPA `@Modifying` 정합성 관리, 장애 격리, 프록시 IP 복원을 함께 챙겨야 운영 환경에서 안정적으로 동작합니다. 전체 코드는 아래 저장소에서 확인할 수 있습니다.
 
-{% linkpreview "https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge" %}
+<https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge>

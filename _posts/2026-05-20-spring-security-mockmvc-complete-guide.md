@@ -438,6 +438,6 @@ JaCoCo 커버리지 측정 결과, `ApiSecurityConfig`, `AdminWebSecurityConfig`
 
 `@WithMockUser`에만 의존하지 않고 실제 HTTP 헤더와 쿠키를 모킹하는 MockMvc 테스트를 작성함으로써, 리팩토링이나 버전 업그레이드 시에도 흔들리지 않는 든든한 보안 안전망을 구축하시길 권장합니다.
 
-{% linkpreview "https://docs.spring.io/spring-security/reference/servlet/test/mockmvc.html" %}
+<https://docs.spring.io/spring-security/reference/servlet/test/mockmvc.html>
 
 

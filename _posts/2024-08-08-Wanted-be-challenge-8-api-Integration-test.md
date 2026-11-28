@@ -41,7 +41,7 @@ class KotestProjectConfig : AbstractProjectConfig() {
 
 Gradle `java-test-fixtures` 플러그인(`src/testFixtures/kotlin`)으로 테스트 데이터 팩토리를 분리하고, [Fixture Monkey](/posts/fixture-monkey/)에 `KotlinPlugin`과 `JakartaValidationPlugin`을 조합해 Bean Validation 제약을 만족하는 요청 DTO를 자동 생성했습니다.
 
-{% linkpreview "https://docs.gradle.org/current/userguide/java_testing.html#sec:java_test_fixtures" %}
+<https://docs.gradle.org/current/userguide/java_testing.html#sec:java_test_fixtures>
 
 ```kotlin
 // src/testFixtures/kotlin/ArticleFixture.kt
@@ -305,4 +305,4 @@ class ArchitectureTest :
 
 `ImportOption.DoNotIncludeTests()`로 프로덕션 클래스만 검사하고, `.allowEmptyShould(true)`로 빈 서브 패키지의 오탐 실패를 막았습니다. 통합·단위·아키텍처 테스트를 계층화해 기능 회귀와 설계 훼손을 CI 단계에서 함께 차단합니다.
 
-{% linkpreview "https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge" %}
+<https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge>

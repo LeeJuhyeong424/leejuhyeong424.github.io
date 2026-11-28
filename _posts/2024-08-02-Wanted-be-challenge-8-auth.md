@@ -272,4 +272,4 @@ DB 벤더별 부분 인덱스 없이 H2와 PostgreSQL 모두에서 재가입을 
 > - **세션 무효화**: 탈퇴 시 활성 Refresh Token을 함께 폐기하고, Access Token 즉시 차단이 필요하면 Redis 블랙리스트를 연동합니다.
 {: .prompt-warning }
 
-{% linkpreview "https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge" %}
+<https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge>

@@ -233,6 +233,6 @@ MessageBodyWriter not found for media type=application/json, type=class com.exam
 
 JSR-370을 계승한 Jakarta REST(JAX-RS)는 벤더 중립적인 선언적 REST 표준입니다. Spring Boot 환경에서는 Spring MVC가 압도적인 생산성을 제공하지만, Quarkus·Jakarta EE 생태계를 다루거나 표준 웹 파이프라인 구조를 이해하려면 JAX-RS의 Provider 체인과 생명주기 모델을 정확히 파악해 두어야 합니다.
 
-{% linkpreview "https://jakarta.ee/specifications/restful-ws/3.1/" %}
+<https://jakarta.ee/specifications/restful-ws/3.1/>
 
-{% linkpreview "https://quarkus.io/guides/rest" %}
+<https://quarkus.io/guides/rest>

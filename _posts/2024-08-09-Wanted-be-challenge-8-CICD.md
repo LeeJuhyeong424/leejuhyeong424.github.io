@@ -289,4 +289,4 @@ Please consider disabling one or the other.
 
 테스트·정적 분석·네이티브 멀티아치 빌드를 단일 워크플로우로 통합해 중복 실행을 없애고, 고정 중간 태그와 `imagetools create`로 레지스트리를 깔끔하게 유지할 수 있었습니다. 전체 코드는 아래 저장소에서 확인할 수 있습니다.
 
-{% linkpreview "https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge" %}
+<https://github.com/cmsong111/Wanted-PreOnBoarding-Backend-Challenge>

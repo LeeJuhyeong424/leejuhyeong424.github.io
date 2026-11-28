@@ -138,4 +138,4 @@ jobs:
 
 20줄 남짓의 `:site, :post_read` 훅으로 디스크 폴더 구조와 블로그 카테고리를 완전히 동기화할 수 있었습니다. Jekyll 훅의 전체 이벤트 목록은 공식 문서에서 확인할 수 있습니다.
 
-{% linkpreview "https://jekyllrb.com/docs/plugins/hooks/" %}
+<https://jekyllrb.com/docs/plugins/hooks/>
