@@ -5,121 +5,71 @@ order: 4
 mermaid: true
 ---
 
-> 🐙 **쭈꾸미블로그**에 오신 걸 환영합니다!  
-> 다리가 여덟 개라 이것저것 다 건드려 보는 개발자의 기록 저장소입니다.
+> 🐙 **쭈꾸미블로그**
+> 다리 여덟 개로 이것저것 다 건드려 보는 개발자 기록장
 {: .prompt-tip }
 
-## 👋 About Me
+## 👋 누구냐면
 
-안녕하세요, **chosinong**입니다.
+**chosinong**임. 필요한 거 생기면 일단 만들어 보는 사람.
 
-웹도 만들고, 그룹웨어도 만들고, 안드로이드 앱도 만들고, 마인크래프트 서버도 열고 플러그인도 만듭니다.
-한 우물만 파는 대신 **여덟 개의 다리로 여러 우물을 동시에 파는** 중이에요. 🐙
+요즘은 혼자 다 안 하고 AI(Claude Code)를 팀처럼 굴려서 만듦.
+내가 팀장한테 시키면 팀장이 DB·서버·웹·앱·테스트 담당 팀원들한테 나눠 주는 식.
+그래서 코드 치는 시간보다 "이거 왜 이렇게 했어?", "몇 % 됐어?", "시간 얼마나 걸려?" 묻는 시간이 더 많음 ㅋㅋ
 
-머리는 하나라 금방 까먹기 때문에, 알게 된 건 **전부** 여기에 적어 둡니다.
+머리는 하나라 금방 까먹어서 알게 된 건 여기 다 적어 둠.
 
-| 항목 | 내용 |
-| :--- | :--- |
-| 🏷️ 닉네임 | chosinong |
-| 🌏 블로그 | [leejuhyeong.pe.kr](https://leejuhyeong.pe.kr) |
-| 🐙 GitHub | [@LeeJuhyeong424](https://github.com/LeeJuhyeong424) |
-| ✉️ Email | <poorruralfarmers@gmail.com> |
+## 🦑 다리별로 하는 거
 
-## 🦑 8개의 다리로 하는 일
-
-| 다리 | 분야 | 하는 것 |
+| 다리 | 뭐 만드는지 | 쓰는 거 |
 | :---: | :--- | :--- |
-| 🦵 1 | **Web** | Next.js 기반 웹 서비스 개발 |
-| 🦵 2 | **Groupware** | 사내용 그룹웨어 시스템 개발 |
-| 🦵 3 | **Android** | 안드로이드 앱 개발 |
-| 🦵 4 | **Minecraft Plugin** | Spigot / Paper 플러그인 개발 |
-| 🦵 5 | **Minecraft Server** | 모드 서버·플러그인 서버 운영 |
-| 🦵 6 | **Automation** | Python으로 귀찮은 일 자동화 |
-| 🦵 7 | **Infra** | Linux 서버, Docker로 배포·운영 |
-| 🦵 8 | **???** | 다음에 꽂힐 무언가 👀 |
+| 🦵 1 | **근태관리 계산기** — 스케줄 근무하는 사람이 달력에 출퇴근 찍으면 이번 달 월급(세전·세후)을 미리 계산해 줌. 옛날 버전 쓰다가 갈아엎는 중이고 곧 다시 나옴 | Next.js, Kotlin, Supabase, Cloudflare Pages |
+| 🦵 2 | **돈벌어야지** — 일하는 데가 여러 곳이면 근무일마다 알람 맞추기 귀찮아서 만든 알람 앱. 그날 근무에 맞는 알람만 폰이랑 갤럭시 워치에서 울림 | Kotlin, Android, Wear OS |
+| 🦵 3 | **틱톡 라이브 게임** — 방송 보는 사람들 채팅·선물·좋아요로 굴러가는 게임 3개(졸라맨 난투, 세포 키우기, 국가 대항전) | TypeScript, Node, WebSocket, Vite |
+| 🦵 4 | **AI 사무실** — 내 PC에서 돌아가는 Claude 팀원들이 지금 뭐 하는지 가상 사무실 그림으로 보여 줌. 팀원들이 날아다니고 순간이동해서 고치는 중 | TypeScript, Vite |
+| 🦵 5 | **자동화** — 입금 알림 같은 귀찮은 거 폰이랑 Cloudflare Worker로 알아서 돌게 하기 | Cloudflare Workers, Android |
+| 🦵 6 | **웹 개발** — 작은 가게용 관리 프로그램 같은 것도 만듦 | Next.js |
+| 🦵 7 | **이 블로그** — 예약 글 올라가는 것까지 자동으로 돌게 해 둠 | Jekyll, GitHub Actions |
+| 🦵 8 | **???** — 다음에 꽂힐 거 👀 | |
 
-## 🛠️ Tech Stack
+## 📚 여기 올라오는 글
 
-**Language**
+근태관리 계산기 다시 만들기 연재
+: 갈아엎기로 한 이유부터 명세서 먼저 쓰기, 기술 고르기, AI 팀으로 단계별로 만든 과정, 출시까지 순서대로 올라옴
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+개발 메모·삽질 기록
+: 직접 겪은 에러랑 결국 어떻게 해결했는지
 
-**Framework & Platform**
+만들면서 배운 거
+: 앱·웹·서버 만들다 알게 된 거, 다음에 또 까먹을 거
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Spigot](https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white)
-![Paper](https://img.shields.io/badge/Paper-444444?style=for-the-badge&logo=papermc&logoColor=white)
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Infra & Tools**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-## 📚 이 블로그에 쌓이는 것
-
-개발 메모·팁
-: 자주 쓰는 명령어, 설정 방법, 자꾸 까먹는 문법
-
-트러블슈팅
-: 직접 겪은 에러와 삽질, 그리고 결국 해결한 방법
-
-프로젝트 기록
-: 웹·그룹웨어·앱을 만들면서 고민하고 배운 것
-
-게임 서버·플러그인
-: 마인크래프트 서버 세팅, 모드 구성, 플러그인 개발기
-
-그 밖의 모든 것
-: 알게 된 건 일단 전부 기록합니다 📝
-
-> 쭈꾸미는 먹물을 뿜지만, 이 블로그는 **삽질의 흔적**을 남깁니다.  
-> 같은 에러로 검색하다 여기 도착하셨다면, 부디 도움이 되길! 🙏
-{: .prompt-info }
-
-## 🏗️ Blog Stack
-
-이 블로그는 이렇게 굴러갑니다.
+## 🏗️ 블로그는 이렇게 돌아감
 
 ```mermaid
 flowchart LR
-  A["✍️ Markdown 작성"] --> B["📦 GitHub Push"]
-  B --> C["⚙️ GitHub Actions<br/>Jekyll 빌드"]
-  C --> D["🚀 GitHub Pages"]
-  D --> E["🛡️ Cloudflare"]
+  A["✍️ 마크다운으로 글 씀"] --> B["📦 GitHub에 올림"]
+  B --> C["⏰ 예약 시간 되면<br/>Cloudflare Worker가 빌드 요청"]
+  C --> D["⚙️ GitHub Actions<br/>Jekyll 빌드"]
+  D --> E["🚀 GitHub Pages"]
   E --> F["🌏 leejuhyeong.pe.kr"]
 ```
 
-- **Generator** : [Jekyll](https://jekyllrb.com/)
-- **Theme** : [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
-- **Hosting** : GitHub Pages + GitHub Actions
-- **Domain / CDN** : Cloudflare
+- **만드는 도구**: [Jekyll](https://jekyllrb.com/) + [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 테마
+- **올리는 곳**: GitHub Pages
+- **도메인**: Cloudflare DNS
 
-## 🎯 Goals
+## 🎯 하고 싶은 거
 
-- [x] 블로그 개설하기
-- [x] 커스텀 도메인 연결하기
-- [ ] 꾸준히 글 쓰기 (주 1회 이상)
-- [ ] 애드센스 승인받기
-- [ ] 댓글 기능 붙이기
+- [x] 블로그 열기
+- [x] 내 도메인 붙이기
+- [x] 예약 글 자동으로 올라가게 하기
+- [ ] 근태관리 계산기 새 버전 출시
+- [ ] 꾸준히 글 쓰기
+- [ ] 애드센스 승인
 - [ ] 여덟 번째 다리 정하기 🐙
 
 ---
 
-> 글에 틀린 내용이 있거나 궁금한 점이 있다면 언제든 [이메일](mailto:poorruralfarmers@gmail.com)로 알려 주세요.  
-> 쭈꾸미는 피드백을 먹고 자랍니다. 🍜
+> 틀린 거 있거나 궁금한 거 있으면 [GitHub 이슈](https://github.com/LeeJuhyeong424/leejuhyeong424.github.io/issues)에 남겨 줘. 누구나 볼 수 있는 글이니까 개인정보는 적지 말고!
+> 쭈꾸미는 피드백 먹고 큼 🍜
 {: .prompt-warning }

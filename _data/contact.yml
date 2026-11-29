@@ -6,9 +6,10 @@
 # - type: twitter
   # icon: "fa-brands fa-x-twitter"
 
-- type: email
-  icon: "fas fa-envelope"
-  noblank: true # open link in current tab
+# 메일은 공개하지 않음: 문의는 GitHub 이슈로 받음(소개·개인정보처리방침 참고)
+# - type: email
+#   icon: "fas fa-envelope"
+#   noblank: true # open link in current tab
 
 - type: rss
   icon: "fas fa-rss"
