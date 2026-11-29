@@ -4,9 +4,14 @@ description: "본인인증은 건당 비용이 든다. 아무나 가입 버튼�
 date: 2026-12-10 10:17:42 +0900
 categories: [급여 계산기 개발기]
 tags: [가입, 본인인증, 개인정보, supabase, 유니코드]
+image:
+  path: /assets/img/posts/salary-calc/signup-approval-flow.png
+  alt: SNS 로그인, 가입 요청, 관리자 승인, 본인인증, 가입 완료 순서와 승인제를 끄면 바로 본인인증
 ---
 
 [지난 글](/posts/series-22-retrospective/)에서 연재 마무리 회고를 썼다. 근데 출시 전에 손볼 게 또 생겼다 ㅋㅋ 그래서 2부다.
+
+![SNS 로그인, 가입 요청, 관리자 승인, 본인인증, 가입 완료 순서와 승인제를 끄면 바로 본인인증](/assets/img/posts/salary-calc/signup-approval-flow.png)
 
 ## 본인인증은 건당 돈이 든다
 

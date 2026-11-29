@@ -4,9 +4,14 @@ description: "웹에 robots.txt를 넣어 AI 학습 봇·중국 봇·웹 보관�
 date: 2026-12-12 10:08:37 +0900
 categories: [급여 계산기 개발기]
 tags: [robots.txt, sitemap, cloudflare-pages, 보안헤더, referrer-policy, seo]
+image:
+  path: /assets/img/posts/salary-calc/robots-headers.png
+  alt: robots.txt, _headers 보안 머리말, 설명서 주소 분리 세 가지
 ---
 
 [지난 글](/posts/series-24-login-switch/)에서 로그인 방식 막기를 만들었다. 이번엔 화면 말고 **화면 밖**이다. 검색 봇한테 뭘 보여 줄지, 브라우저한테 뭘 지키라고 할지.
+
+![robots.txt, _headers 보안 머리말, 설명서 주소 분리 세 가지](/assets/img/posts/salary-calc/robots-headers.png)
 
 기능은 다 만들었는데, `robots.txt`도 `sitemap.xml`도 없었다 ㅋㅋ
 

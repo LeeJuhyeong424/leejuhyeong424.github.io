@@ -4,9 +4,14 @@ description: "GitHub Pages + Jekyll(Chirpy) 블로그에서 미래 날짜 글을
 date: 2026-12-13 10:33:51 +0900
 categories: [급여 계산기 개발기]
 tags: [github-pages, jekyll, chirpy, cloudflare-workers, github-actions, htmlproofer, 애드센스]
+image:
+  path: /assets/img/posts/salary-calc/blog-scheduler.png
+  alt: 미래 날짜 글, Cloudflare Worker, GitHub Actions, GitHub Pages 순서와 예비 GitHub 예약 실행
 ---
 
 [지난 글](/posts/series-25-robots-headers/)은 웹의 robots.txt랑 보안 머리말이었다. 이번엔 잠깐 옆길이다. 지금 읽고 있는 **이 블로그** 얘기.
+
+![미래 날짜 글, Cloudflare Worker, GitHub Actions, GitHub Pages 순서와 예비 GitHub 예약 실행](/assets/img/posts/salary-calc/blog-scheduler.png)
 
 이 연재는 글을 한꺼번에 써 두고 하루 1~2편씩 날짜를 박아서 올린다. 근데 GitHub Pages에는 "예약 발행" 버튼이 없다. 그래서 만든 구조를 정리했다.
 

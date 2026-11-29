@@ -4,9 +4,14 @@ description: "운영 설정에서 구글·카카오·네이버 로그인을 하�
 date: 2026-12-11 10:42:09 +0900
 categories: [급여 계산기 개발기]
 tags: [소셜로그인, supabase, jwt, 보안, 코드리뷰, ai]
+image:
+  path: /assets/img/posts/salary-calc/login-switch.png
+  alt: 운영 설정에서 네이버를 끄면 로그인 화면 버튼이 회색이 되고 사유가 보이며 서버도 거절
 ---
 
 [지난 글](/posts/series-23-signup-approval/)에서 가입 승인제를 만들었다. 이번엔 **로그인을 잠깐 막는** 기능이다.
+
+![운영 설정에서 네이버를 끄면 로그인 화면 버튼이 회색이 되고 사유가 보이며 서버도 거절](/assets/img/posts/salary-calc/login-switch.png)
 
 ## 네이버가 점검하면?
 

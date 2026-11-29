@@ -4,9 +4,14 @@ description: "개발·검토·화면 테스트까지 다 끝나고 합치기만 
 date: 2026-12-14 10:21:16 +0900
 categories: [급여 계산기 개발기]
 tags: [python, git, github-actions, ci, 강제push, 회고]
+image:
+  path: /assets/img/posts/salary-calc/last-five-percent.png
+  alt: 진행 기록 파일 66MB 사고와 CI 두 번 실패 뒤 통과까지의 흐름
 ---
 
 [지난 글](/posts/series-26-blog-automation/)은 이 블로그의 예약 글 구조였다. 다시 급여 계산기로 돌아온다.
+
+![진행 기록 파일 66MB 사고와 CI 두 번 실패 뒤 통과까지의 흐름](/assets/img/posts/salary-calc/last-five-percent.png)
 
 [#24](/posts/series-24-login-switch/)의 로그인 방식 막기(B-0121) 작업은 밤 11시쯤 거의 끝나 있었다. DB, 서버, 웹, 앱 개발 끝. 검토 1번 + 바뀐 부분 다시 검토 끝. qa 화면 테스트도 웹 31건, 앱 새 클래스 15건 포함 다 통과.
 
