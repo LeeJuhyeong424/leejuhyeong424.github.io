@@ -1,6 +1,6 @@
 ---
 title: "[급여 계산기 개발기 #35] 블로그를 주황 구름으로 — IndexNow 켜고, 이미 올린 글은 직접 알리기"
-description: "GitHub Pages 블로그가 Cloudflare 'DNS 전용'(회색 구름)이라 IndexNow가 안 돌고 있었다. SSL 모드를 바꾸면 같은 도메인의 다른 서비스가 깨질까 걱정했는데, 터널로 붙은 서비스는 SSL 모드와 상관없었다. 주황 구름으로 바꾸고 Crawler Hints를 켠 뒤, 이미 올린 글은 IndexNow API로 직접 보냈다."
+description: "GitHub Pages 블로그가 Cloudflare 'DNS 전용'(회색 구름)이라 IndexNow가 안 돌고 있었다. SSL 모드를 바꾸면 같은 도메인의 다른 서비스가 깨질까 걱정했는데, 터널로 붙은 서비스는 SSL 모드와 상관없었다. 주황 구름으로 바꾸고 Crawler Hints를 켠 뒤, 이미 올린 글은 IndexNow API로 직접 보냈다. 그런데 글 페이지가 DYNAMIC이라 자동 알림을 믿을 수 없어서, 블로그를 올릴 때 새 글만 보내게 바꿨다."
 date: 2026-12-22 10:24:13 +0900
 categories: [급여 계산기 개발기]
 tags: [cloudflare, indexnow, github-pages, dns, seo, 블로그]
@@ -19,7 +19,7 @@ image:
 
 **IndexNow**는 반대다. 내가 먼저 "이 주소 바뀌었어"라고 **알려 주는** 약속이다. Bing, 네이버, Yandex 같은 곳이 받는다. 구글은 안 쓴다(구글은 sitemap과 Search Console).
 
-도메인을 Cloudflare에 두고 있으면 **Crawler Hints**라는 설정 하나로 이걸 자동으로 해 준다. Cloudflare가 페이지가 바뀐 걸 보면 대신 알린다.
+도메인을 Cloudflare에 두고 있으면 **Crawler Hints**라는 설정으로 이걸 대신 해 준다. Cloudflare가 페이지가 바뀐 것 같으면 알린다. AI 팀장은 처음에 **켜기만 하면 되는 것처럼** 설명했다. 그게 아닐 수 있었다(아래 "예약 글은").
 
 > 우리 클라우드플레어 indexnow 작동하지?
 
@@ -34,7 +34,7 @@ X-GitHub-Request-Id: ...
 
 `cf-ray`(Cloudflare를 거치면 붙는 표시)가 없다. DNS 설정이 **회색 구름**, 즉 "DNS 전용"이었다. Cloudflare는 주소만 알려 주고, 실제 요청은 GitHub로 바로 간다. Cloudflare가 요청을 못 보니 "바뀌었다"도 모르고, IndexNow도 못 보낸다.
 
-Crawler Hints는 **주황 구름**(프록시)일 때만 돈다.
+Crawler Hints가 돌려면 일단 **주황 구름**(프록시)이어야 한다. 이것만으로 충분하지는 않다는 건 나중에 알았다.
 
 ## SSL 모드 바꾸면 다른 서비스 괜찮나?
 
@@ -113,13 +113,41 @@ curl -H "Content-Type: application/json; charset=utf-8" \
 
 ### 예약 글은
 
-이 블로그는 날짜가 미래인 글을 Cloudflare Worker가 그 시각에 공개한다([#26](/posts/series-26-blog-automation/)). 공개되면 새 페이지가 생기고, 그건 Crawler Hints가 알린다. 혹시 빠지면 같은 방법으로 그 주소만 보내면 된다.
+이 블로그는 날짜가 미래인 글을 Cloudflare Worker가 그 시각에 공개한다([#26](/posts/series-26-blog-automation/)). 처음엔 AI 팀장이 "공개되면 Crawler Hints가 알린다"고 했다.
+
+그날 밤에 내가 물었다.
+
+> 우리 오늘 올라간 블로그 글은 인덱싱이 받아갔을려나
+
+AI 팀장이 확인하다가 자기 설명이 틀렸을 수 있다고 했다. Cloudflare 문서에는 **캐시 상태가 `MISS`일 때** 바뀐 것으로 본다고 적혀 있다. 근데 우리 글을 열어 보면 이렇다.
+
+```
+cf-cache-status: DYNAMIC
+```
+
+`DYNAMIC`은 "캐시하지 않음"이다. 글 세 개를 두 번씩 열어 봤는데 전부 `DYNAMIC`이었다. 그래서 **자동 알림이 안 가고 있을 가능성이 크다.** 문서에 `DYNAMIC`일 때 어떻게 되는지는 없어서 확정은 못 했다.
+
+| | 캐시를 켠다 | 캐시는 끈 채로 직접 보낸다 |
+|---|---|---|
+| 알림 | Cloudflare가 `MISS`를 보고 보냄 | 블로그를 올릴 때 우리가 보냄 |
+| 확인 | 실제로 갔는지 보기 어려움 | 응답이 기록에 남음 |
+| 걸리는 것 | 사본이 남은 동안 옛 화면이 보일 수 있음 | 글이 빨라지지는 않음 |
+
+**직접 보내는 쪽**으로 했다. 블로그를 올리는 GitHub 작업이 이렇게 한다.
+
+1. 올리기 전에 지금 공개된 sitemap을 받는다
+2. 새로 만든 sitemap과 비교해서 **새 글, 날짜가 바뀐 글**만 고른다
+3. 올린 뒤 그 글이 열리는지(200) 본다
+4. 열리는 것만 IndexNow로 보낸다
+
+새 글이 없으면 아무것도 안 보내고, 실패해도 블로그는 그대로 올라간다. 지금 sitemap을 못 받으면 **전부 새 글로 보여서** 다 보내 버릴 수 있으니, 그때는 안 보내게 했다.
 
 ## 해 보니까
 
-- IndexNow가 "켜져 있다"고 믿기 전에 **응답 머리말에 `cf-ray`가 있는지** 보자. 회색 구름이면 Cloudflare는 아무것도 못 본다.
+- IndexNow가 "켜져 있다"고 믿기 전에 **응답 머리말을** 보자. `cf-ray`가 없으면 회색 구름, `cf-cache-status`가 `DYNAMIC`이면 자동 알림을 믿기 어렵다.
 - GitHub Pages를 주황 구름으로 쓸 땐 SSL **전체(Full)**. 가변이면 무한 새로고침.
 - 같은 도메인에 **터널**로 붙은 서비스는 SSL 모드에 영향받지 않는다.
 - 이미 있는 글은 IndexNow API로 **한 번에 직접**. 키 파일 하나, 요청 하나.
+- 예약 글처럼 계속 생기는 글은 **배포 작업에서 새 글만** 보내게 하자. "알아서 되겠지"보다 기록이 남는 게 낫다.
 
 **다음 글:** 앱 출시 — 내부 테스트를 건너뛰었다
