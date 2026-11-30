@@ -126,4 +126,4 @@ npx supabase functions deploy <함수> --project-ref <ref> --import-map supabase
 - 강제 업데이트가 versionName을 보면, 새 버전마다 **이름도** 올려야 한다.
 - 최소 버전은 **새 버전을 받을 수 있게 된 뒤에** 올리자.
 
-**다음 글:** (구글 브랜딩 인증 결과가 나오면)
+**다음 글:** 2.0.1로 올리려는데 저장이 안 된다
