@@ -22,7 +22,7 @@
 └── .github/
     ├── workflows/pages-deploy.yml  # 빌드·검사·배포·IndexNow
     ├── scripts/indexnow.py         # 새 글·바뀐 글 고르기, IndexNow로 알리기
-    └── blog-scheduler.js           # 예약 글 시각에 빌드를 요청하는 Cloudflare Worker 코드 사본
+    └── blog-scheduler.js           # 예약 글 시각에 빌드를 요청하는 Cloudflare Worker 코드 사본(_posts를 직접 읽음)
 ```
 
 ## 글 쓰기
@@ -68,13 +68,14 @@ image:
 
 - `date`를 앞으로의 시각으로 적으면 그 시각이 지나기 전까지는 빌드에 들어가지 않습니다. **그 시각 뒤에 빌드가 한 번 더 돌아야** 공개됩니다.
 - GitHub 예약 실행이 몇 시간씩 밀릴 때가 있어서, Cloudflare Worker(`blog-scheduler`)가 10분마다 깨어나 지난 20분 안에 예약 시각이 지난 글이 있으면 이 워크플로를 실행해 달라고 요청합니다.
-- 저장소의 `.github/blog-scheduler.js`는 **사본**입니다. 실제로 도는 Worker는 Cloudflare에 따로 배포되어 있으므로, 사본을 고친 뒤 Cloudflare에도 같은 내용을 올려야 반영됩니다.
+- Worker는 예약 시각 목록을 따로 갖고 있지 않습니다. 깨어날 때마다 `_posts`에서 **오늘·어제(한국 날짜) 파일**을 찾아 머리말 `date:`를 읽습니다. 그래서 파일 이름의 날짜와 `date`의 날짜가 같아야 합니다.
+- 저장소의 `.github/blog-scheduler.js`는 Cloudflare에 배포된 Worker 코드의 **사본**입니다. Worker 동작을 바꿀 때만 사본을 고친 뒤 Cloudflare에도 같은 내용을 올립니다.
+- Worker 주소를 열면 오늘·내일 예약 글과 읽은 시각을 보여 줍니다(빌드 요청은 하지 않음).
 
 **새 예약 글을 쓸 때**
 
-1. 글의 `date`에 공개 시각(한국 시각, `+0900`)을 적습니다.
-2. `blog-scheduler.js`의 `POSTS` 목록에 같은 시각을 `"2026-12-29T10:13:22+09:00"` 꼴로 더합니다.
-3. 바뀐 Worker 코드를 Cloudflare에 배포합니다.
+1. 파일 이름 날짜와 같은 날로 글의 `date`에 공개 시각(한국 시각, `+0900`)을 적습니다.
+2. `main`에 올립니다. Worker는 고치지 않습니다.
 
 ## 연재 "급여 계산기 개발기"
 
