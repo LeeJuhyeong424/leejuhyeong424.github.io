@@ -4,9 +4,14 @@ description: "PG 계약의 마지막 관문은 보증보험이었다. 월 정산
 date: 2027-01-02 10:27:31 +0900
 categories: [급여 계산기 개발기]
 tags: [pg, 전자결제, 보증보험, 지급보증보험, 본인인증, 개인사업자]
+image:
+  path: /assets/img/posts/salary-calc/guarantee-insurance.png
+  alt: 서류와 등기, 카드사 심사 PPT, 보증보험, 증권 회신, 본인인증사 재제출, 심사 현황 순서
 ---
 
 [#20](/posts/series-20-pg-paperwork/)에서 계약서에 도장 찍어 등기로 보냈고, [#30](/posts/series-30-submall-review-deck/)에서 카드사 심사용 PPT를 채워 냈다. PG사 안내 메일에는 순서가 세 개였다.
+
+![서류와 등기, 카드사 심사 PPT, 보증보험, 증권 회신, 본인인증사 재제출, 심사 현황 순서](/assets/img/posts/salary-calc/guarantee-insurance.png)
 
 | 순서 | 할 일 | 글 |
 |---|---|---|
