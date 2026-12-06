@@ -9,7 +9,7 @@ image:
   alt: 로그인 창 주소에서 브랜딩 입력, 첫 신청 실패, 소유 확인 점검, 다시 신청, 승인까지
 ---
 
-[지난 글](/posts/series-42-store-listing-draft/) 끝에 "다음 글은 구글 브랜딩 인증 결과가 나오면"이라고 적었다. 결과가 나왔다. **승인**이다.
+[지난 글](/posts/series-42-store-listing-draft/)을 쓸 때는 구글 브랜딩 인증 결과를 기다리고 있었다. 결과가 나왔다. **승인**이다.
 
 ![로그인 창 주소에서 브랜딩 입력, 첫 신청 실패, 소유 확인 점검, 다시 신청, 승인까지](/assets/img/posts/salary-calc/google-brand-verification.png)
 
