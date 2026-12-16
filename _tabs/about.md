@@ -70,6 +70,11 @@ flowchart LR
 
 ---
 
-> 틀린 거 있거나 궁금한 거 있으면 [GitHub 이슈](https://github.com/LeeJuhyeong424/leejuhyeong424.github.io/issues)에 남겨 줘. 누구나 볼 수 있는 글이니까 개인정보는 적지 말고!
+## 📮 연락
+
+- **이메일**: [salarycalculator.app@gmail.com](mailto:salarycalculator.app@gmail.com)
+- 글 내용 문의, 틀린 내용 제보, 협업 제안 모두 이메일로 받아요.
+
+> 틀린 거 있거나 궁금한 거 있으면 [GitHub 이슈](https://github.com/LeeJuhyeong424/leejuhyeong424.github.io/issues)나 위 이메일로 남겨 줘. 이슈는 누구나 볼 수 있으니까 개인정보는 적지 말고!
 > 쭈꾸미는 피드백 먹고 큼 🍜
 {: .prompt-warning }
