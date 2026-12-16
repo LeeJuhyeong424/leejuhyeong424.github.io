@@ -1,0 +1,36 @@
+---
+layout: null
+permalink: /feed.xml
+# 테마 기본 피드(Atom, 요약만)를 덮어쓴다. 네이버 서치어드바이저가 읽을 수 있게 RSS 2.0 + 본문 전체.
+# 상대 주소(/assets, /posts)는 절대 주소로 바꾼다(네이버: 피드 안 URL은 소유확인 도메인과 같아야 함).
+---
+{%- assign base = site.url | append: site.baseurl -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>{{ site.title | xml_escape }}</title>
+<link>{{ base }}/</link>
+<description>{{ site.description | default: site.tagline | xml_escape }}</description>
+<language>ko-KR</language>
+<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+<atom:link href="{{ base }}/feed.xml" rel="self" type="application/rss+xml"/>
+{%- for post in site.posts limit: 10 %}
+{%- assign post_url = post.url | absolute_url %}
+{%- assign body = post.content
+  | replace: 'src="/', 'src="__BASE__/'
+  | replace: 'href="/', 'href="__BASE__/'
+  | replace: '__BASE__', base
+  | replace: ']]>', ']]]]><![CDATA[>' %}
+<item>
+<title>{{ post.title | xml_escape }}</title>
+<link>{{ post_url }}</link>
+<guid isPermaLink="true">{{ post_url }}</guid>
+<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+{%- for category in post.categories %}
+<category>{{ category | xml_escape }}</category>
+{%- endfor %}
+<description><![CDATA[{{ body }}]]></description>
+</item>
+{%- endfor %}
+</channel>
+</rss>
