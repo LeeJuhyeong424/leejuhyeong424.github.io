@@ -1,7 +1,7 @@
 ---
 title: "[급여 계산기 개발기 #33] R8 켜고 Sentry에 mapping 올리기 — 63MB가 13MB가 됐고, 버전 번호 하나를 날렸다"
 description: "Play 콘솔이 '코드 축소·난독화 안 됨'이라고 해서 R8을 켰다. APK 63MB가 12.9MB가 됐다. 대신 크래시 기록이 a.b.c 같은 이름으로 보이니 mapping 파일을 Sentry에 자동으로 올리게 했다. 시험 번들을 Play에 올려 버려서 versionCode 15는 다시 못 쓰게 됐다."
-date: 2026-12-20 10:31:09 +0900
+date: 2026-12-25 10:31:09 +0900
 categories: [급여 계산기 개발기]
 tags: [android, r8, proguard, sentry, play-console, gradle]
 image:

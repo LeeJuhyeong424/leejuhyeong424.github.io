@@ -1,7 +1,7 @@
 ---
 title: "[급여 계산기 개발기 #40] 함수 하나 올리는 데 네 번 막혔다 — 그리고 강제 업데이트가 안 되는 버전 번호"
 description: "Supabase Edge Function 하나만 배포하려는데 자리 표시 글자, 폴더로 쓰던 .env, 403 권한, import map에서 차례로 막혔다. 각 오류의 뜻과 푸는 법, 그리고 versionCode만 올리고 versionName을 그대로 두면 강제 업데이트를 걸 수 없는 함정."
-date: 2026-12-27 10:45:14 +0900
+date: 2027-01-11 10:45:14 +0900
 categories: [급여 계산기 개발기]
 tags: [supabase, edge-functions, deno, android, 배포, 버전관리]
 image:

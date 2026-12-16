@@ -1,7 +1,7 @@
 ---
 title: "[급여 계산기 개발기 #35] 블로그를 주황 구름으로 — IndexNow 켜고, 이미 올린 글은 직접 알리기"
 description: "GitHub Pages 블로그가 Cloudflare 'DNS 전용'(회색 구름)이라 IndexNow가 안 돌고 있었다. SSL 모드를 바꾸면 같은 도메인의 다른 서비스가 깨질까 걱정했는데, 터널로 붙은 서비스는 SSL 모드와 상관없었다. 주황 구름으로 바꾸고 Crawler Hints를 켠 뒤, 이미 올린 글은 IndexNow API로 직접 보냈다. 그런데 글 페이지가 DYNAMIC이라 자동 알림을 믿을 수 없어서, 블로그를 올릴 때 새 글만 보내게 바꿨다."
-date: 2026-12-22 10:24:13 +0900
+date: 2026-12-30 10:24:13 +0900
 categories: [급여 계산기 개발기]
 tags: [cloudflare, indexnow, github-pages, dns, seo, 블로그]
 image:

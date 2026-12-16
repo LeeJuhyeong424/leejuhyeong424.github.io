@@ -1,7 +1,7 @@
 ---
 title: "[급여 계산기 개발기 #45] 앱으로 돌아왔더니 permission denied — 로그인은 살아 있는데 '로그인 안 한 사람'으로 요청했다"
 description: "새벽에 앱으로 돌아오자 영어 오류 permission denied for function rpc_bootstrap이 떴다. 껐다 켜니 달력은 멀쩡했다. 로그인 라이브러리는 앱이 뒤로 가면 세션을 '불러오는 중'으로 바꾸고, 돌아오면 비동기로 다시 읽는다. 우리 앱은 그걸 기다리지 않고 서버를 불렀다. 고친 것, 검토에서 나온 것, 아직 실제 폰에서 못 본 것."
-date: 2027-01-01 10:21:45 +0900
+date: 2027-01-22 10:21:45 +0900
 categories: [급여 계산기 개발기]
 tags: [android, supabase, supabase-kt, 세션, 라이프사이클, 오류처리]
 image:
