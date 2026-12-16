@@ -1,4 +1,5 @@
 ---
+description: "쭈꾸미블로그 주인 chosinong 소개. 근태관리 급여 계산기와 근무 알람 앱 같은 서비스를 혼자 만들고 운영하며 겪은 개발 과정과 급여 계산 상식을 기록합니다."
 # the default layout is 'page'
 icon: fas fa-info-circle
 order: 4

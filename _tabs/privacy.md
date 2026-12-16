@@ -1,4 +1,5 @@
 ---
+description: "쭈꾸미블로그 개인정보처리방침. 블로그가 직접 모으는 개인정보는 없으며, Google AdSense 광고 쿠키 등 외부 서비스가 처리하는 정보와 맞춤 광고·쿠키를 끄는 방법을 안내합니다."
 title: 개인정보처리방침
 icon: fas fa-shield-alt
 order: 5
